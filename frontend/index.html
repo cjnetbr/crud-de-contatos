@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRUD de Contatos</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+  <!-- ============================
+       TÍTULO
+  ============================= -->
+  <h1>CRUD de Contatos</h1>
+
+  <!-- ============================
+       ÁREA DE MENSAGENS
+  ============================= -->
+  <div id="mensagens">
+    <p id="loading" hidden>Carregando...</p>
+    <p id="erro" hidden></p>
+  </div>
+
+  <!-- ============================
+       FORMULÁRIO DE CONTATO
+  ============================= -->
+  <section id="area-form">
+    <h2>Novo Contato</h2>
+
+    <form id="form-contato">
+
+      <label>
+        Nome:
+        <input type="text" id="nome" placeholder="Ex: Ana Souza" required />
+      </label>
+
+      <label>
+        Email:
+        <input type="email" id="email" placeholder="Ex: ana@gmail.com" required />
+      </label>
+
+      <label>
+        Telefone:
+        <input type="text" id="telefone" placeholder="Ex: (81) 91234-5678" required />
+      </label>
+
+      <label>
+        Categoria:
+        <select id="categoria">
+          <option value="Família">Família</option>
+          <option value="Trabalho">Trabalho</option>
+          <option value="Serviços">Serviços</option>
+          <option value="Outros">Outros</option>
+        </select>
+      </label>
+
+      <label>
+        <input type="checkbox" id="favorito" />
+        Favorito
+      </label>
+
+      <button type="submit">Salvar</button>
+
+      <button type="button" id="cancelar-edicao" hidden>
+        Cancelar edição
+      </button>
+
+    </form>
+  </section>
+
+  <!-- ============================
+       LISTA DE CONTATOS
+  ============================= -->
+  <section id="area-lista">
+    <h2>Lista de Contatos</h2>
+    <ul id="lista-contatos"></ul>
+  </section>
+
+  <!-- ============================
+       SCRIPT PRINCIPAL
+  ============================= -->
+  <script type="module" src="./js/app.js"></script>
+</body>
+
+</html>
